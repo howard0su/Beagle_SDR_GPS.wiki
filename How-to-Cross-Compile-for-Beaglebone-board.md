@@ -1,0 +1,1 @@
+Just type "make xc". Then copy the object files over to the Beagle with "make install_xc". You can then resume doing incremental compilation on the Beagle or the same on your development machine. No more 20 minute compiles on the Beagle when you change a .h file that has a large number of dependencies.
